@@ -1,0 +1,55 @@
+#gtm-server-side-admin-settings form h2 {
+	display: none;
+}
+
+#gtm-server-side-admin-settings .error {
+	color: red;
+	padding-left: 5px;
+}
+
+#gtm-server-side-admin-settings .success {
+	color: green;
+	padding-left: 5px;
+}
+
+.tab-disabled {
+	color: #50575e94;
+}
+
+.tab-disabled:hover {
+	color: #50575e94;
+	background: #dcdcde;
+	cursor: not-allowed;
+}
+
+.gtm-server-side-backfill-wrapper {
+	display: flex;
+	align-items: center;
+	margin-top: 5px;
+
+	svg {
+		margin-right: 5px;
+	}
+}
+
+.gtm-server-side-backfill-info {
+	margin-top: 20px;
+}
+
+.gtm-server-side-backfill-processing {
+	animation: gtm-server-side-spin 2s linear infinite;
+}
+
+@keyframes gtm-server-side-spin {
+	0% {
+		transform: rotate(0deg);
+	}
+	100% {
+		transform: rotate(360deg);
+	}
+}
+
+#gtm-server-side-admin-settings:has( #gtm_server_side_placement-disable:checked ) .gtm-server-side-gtm-exclude-roles {
+	opacity: 0.4;
+	pointer-events: none;
+}
